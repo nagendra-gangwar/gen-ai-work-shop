@@ -1,0 +1,35 @@
+# --- Environments ---
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+share/
+
+# --- Environment Variables / Secrets ---
+.env
+.flaskenv
+*.env.local
+*.env.*.local
+
+# --- Python Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# --- Build & Distribution ---
+dist/
+build/
+*.egg-info/
+nosetests.xml
+coverage.xml
+*.cover
+.coverage
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
