@@ -1,5 +1,4 @@
-# Gen AI Model Limitations Workshop
-## Gemini-Specific Examples (January 2026)
+# Gen AI  Workshop
 
 ---
 
