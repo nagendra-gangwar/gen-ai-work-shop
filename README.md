@@ -1,3 +1,25 @@
+## 🚀 Getting Started
+
+Follow these instructions to get a copy of the project up and running on your local machine.
+
+### Prerequisites
+
+Ensure you have [Git](https://git-scm.com/downloads) installed on your system.
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/nagendra-gangwar/gen-ai-work-shop.git```
+
+2. **Navigate to the project directory**
+
+    ```bash
+    cd gen-ai-work-shop
+
+    ```
+
+
 # Setup Guide - Cross-Platform
 
 This guide works for **Windows, macOS, and Linux**.
